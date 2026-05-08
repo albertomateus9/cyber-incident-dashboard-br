@@ -1,0 +1,11 @@
+[project]
+name = "cyber-incident-dashboard-br"
+version = "0.1.0"
+description = "Cyber-incident dashboard lab with synthetic CERT-style categories, trends, and distribution charts."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Alberto Mateus P. da Gama" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
